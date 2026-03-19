@@ -110,7 +110,7 @@ Building real projects to understand AI from the inside out.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=refkaguenichi&layout=compact&hide_border=true&bg_color=ffffff&title_color=0F172A&text_color=374151&langs_count=8" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=refkaguenichi&layout=compact&hide_border=true&bg_color=ffffff&title_color=0F172A&text_color=374151&langs_count=10" />
 
 </div>
 
