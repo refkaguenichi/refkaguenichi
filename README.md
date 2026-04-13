@@ -103,17 +103,6 @@ Building real projects to understand AI from the inside out.
   Current project    →  AI memory system for fast data retrieval
   Status             →  🌱 Beginner — building to learn
 ```
-
----
-
-## 📊 Most Used Languages
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=refkaguenichi&layout=compact&hide_border=true&bg_color=ffffff&title_color=0F172A&text_color=374151&langs_count=10" />
-
-</div>
-
 ---
 
 ## 🚀 Current Focus
